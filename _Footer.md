@@ -1,1 +1,1 @@
-Moon Boy: (shoo off with Barry) Hey! (groaning, thudding, screaming, Barry chuckles and the DreamWorks Animation logo)
+Hey! (groaning, thudding, screaming, Barry chuckles)
