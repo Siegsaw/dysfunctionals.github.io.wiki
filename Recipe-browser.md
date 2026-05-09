@@ -8,10 +8,22 @@ It is accessed via the top menu.
 * It simply shows all the recipes that are in the database.
 * You are able to search for recipes by name.
 
-# Buttons and inputs:
+# Main buttons and inputs:
 <img width="923" height="316" alt="image" src="https://github.com/user-attachments/assets/eca17b4a-afaf-44d5-beff-f799923e32dd" />
 
 
 **"Search recipes"** - It is the input for searching recipes by name. Start writing and the recipes will be filtered by the input.
 
 **"Cards/List"** - It is a toggle which allows you to switch the recipe view from cards to a list.
+
+# Recipe cards:
+When the resulting recipes are shown via cards you will see this card:
+
+<img width="436" height="291" alt="image" src="https://github.com/user-attachments/assets/16ddcd54-6e54-4f33-820b-d19e70d10329" />
+
+It shows the recipes Region, Flavors, Ingredient amount, calories, time to make, amount of servings.
+Clicking on the 'Show needed ingredients" will show additional information
+
+<img width="390" height="462" alt="image" src="https://github.com/user-attachments/assets/b714227b-bace-4206-bcf6-f3782beeda81" />
+
+
