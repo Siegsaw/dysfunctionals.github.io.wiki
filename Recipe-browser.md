@@ -24,9 +24,9 @@ When the resulting recipes are shown you will see this card/list:
 
 It shows the recipes Region, Flavors, Ingredient amount, calories, time to make, amount of servings.
 
-Clicking on the "Detailed recipe" will send you to the respective recipes page, which shows even more information about the recipe, like it's nutrition, cooking steps.
+Clicking on the **"Detailed recipe"** will send you to the respective recipes page, which shows even more information about the recipe, like it's nutrition, cooking steps.
 
-Clicking on the 'Show needed ingredients" in the card view will show additional information
+Clicking on the **"Show needed ingredients"** in the card view will show additional information about the recipe.
 
 <img width="390" height="462" alt="image" src="https://github.com/user-attachments/assets/b714227b-bace-4206-bcf6-f3782beeda81" />
 
