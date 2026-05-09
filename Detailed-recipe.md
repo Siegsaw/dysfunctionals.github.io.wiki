@@ -1,4 +1,4 @@
-This is the wiki page for the Detailed recipe (/web/recipe.php). It is accessed via the recipe card
+This is the wiki page for the Detailed recipe (/web/recipe.php). It is accessed via the recipe card.
 
 <img width="453" height="239" alt="image" src="https://github.com/user-attachments/assets/25345d99-4228-4bb0-acec-6c147474f85f" />
 
