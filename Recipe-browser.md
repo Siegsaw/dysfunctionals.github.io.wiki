@@ -5,6 +5,7 @@ This is the wiki page for the Recipe brower.
 * It simply shows all the recipes that are in the database.
 * You are able to search for recipes by name.
 
-Buttons and inputs:
+# Buttons and inputs:
 
-**"Search recipes"** - 
+**"Search recipes"** - It is the input for searching recipes by name. Start writing and the recipes will be filtered by the input.
+**"Cards/List"** - It is a toggle which allows you to switch the recipe view from cards to a list.
