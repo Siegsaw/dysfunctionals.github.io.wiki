@@ -6,4 +6,5 @@
 * You are able to search for recipes by name.
 
 Buttons and inputs:
+
 **"Search recipes"** - 
