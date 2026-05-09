@@ -16,10 +16,11 @@ It is accessed via the top menu.
 
 **"Cards/List"** - It is a toggle which allows you to switch the recipe view from cards to a list.
 
-# Recipe cards:
-When the resulting recipes are shown via cards you will see this card:
+# Recipe cards/list:
+When the resulting recipes are shown you will see this card/list:
 
 <img width="436" height="291" alt="image" src="https://github.com/user-attachments/assets/16ddcd54-6e54-4f33-820b-d19e70d10329" />
+<img width="1265" height="121" alt="image" src="https://github.com/user-attachments/assets/625889b6-e294-49be-b19f-ab8c2daf4cfd" />
 
 It shows the recipes Region, Flavors, Ingredient amount, calories, time to make, amount of servings.
 
