@@ -1,4 +1,4 @@
-This is the wiki page for the Recipe brower.
+This is the wiki page for the Recipe browser (browse_recipes.php).
 It is accessed via the top menu.
 <img width="838" height="76" alt="image" src="https://github.com/user-attachments/assets/955acdc9-eee8-4d83-9e4a-673bc31e9e64" />
 
