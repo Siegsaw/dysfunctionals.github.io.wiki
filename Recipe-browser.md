@@ -22,8 +22,11 @@ When the resulting recipes are shown via cards you will see this card:
 <img width="436" height="291" alt="image" src="https://github.com/user-attachments/assets/16ddcd54-6e54-4f33-820b-d19e70d10329" />
 
 It shows the recipes Region, Flavors, Ingredient amount, calories, time to make, amount of servings.
+
 Clicking on the 'Show needed ingredients" will show additional information
 
 <img width="390" height="462" alt="image" src="https://github.com/user-attachments/assets/b714227b-bace-4206-bcf6-f3782beeda81" />
+
+
 
 
