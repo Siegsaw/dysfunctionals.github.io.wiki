@@ -12,7 +12,7 @@ It is accessible at the top, by clicking on the triangle symbol on the right and
 * On the profile page you can select allergens and save them.
 
 
-# Main buttons and inputs:
+# Main buttons and inputs
 <img width="880" height="409" alt="image" src="https://github.com/user-attachments/assets/6779311c-2f4e-420c-a43e-aaacfa680b34" />
 
 
