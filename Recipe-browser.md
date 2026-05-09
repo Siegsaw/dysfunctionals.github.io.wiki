@@ -1,4 +1,4 @@
-## This is the wiki page for the Recipe brower.
+This is the wiki page for the Recipe brower.
 
 # Function:
 * The recipe browser page is meant for finding recipes without putting in any ingredients.
