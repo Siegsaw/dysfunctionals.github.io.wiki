@@ -21,6 +21,7 @@ It is accessible via the menu on the left.
 <img width="1505" height="817" alt="image" src="https://github.com/user-attachments/assets/8f09bed5-bcfd-4024-b1ca-923e399512ff" />
 
 In the picture we see various nutrients. We enter how many of the respective nutrients are in 100 g or pcs of the selected ingredient.
+Nutrients marked * are required to be entered.
 
 <img width="1513" height="852" alt="image" src="https://github.com/user-attachments/assets/d8b7f937-e8bc-4c59-8861-dc3f2dc03956" />
 
