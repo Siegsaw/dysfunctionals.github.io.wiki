@@ -30,7 +30,12 @@ It is accessible via the menu on the left.
 
 <img width="1513" height="837" alt="image" src="https://github.com/user-attachments/assets/51ee2007-2471-4475-aab2-2d0bb6e1f840" />
 
-**"Ingredient"** - ...
+**"Ingredient"** - In this column you can edit the name of the ingredient.
 
+**"Default unit"** - In this column you can change the default unit, a dropdown list will appear.
 
+**"Density g/ml"** - In this column you can write the density g/ml, if necessary.
 
+**"Save"** - This is the button to save the changes.
+
+**"Delete"** - This is the button to remove the ingredient.
