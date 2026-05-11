@@ -34,13 +34,13 @@ Here the user can select all allergens to which they are allergic.
 
 **"Delete profile"** - This is the button to delete a user profile.
 
-//TRŪKSTA FOTO
+<img width="357" height="530" alt="image" src="https://github.com/user-attachments/assets/a23ad2eb-2a77-48f9-86d8-ecff69d6c0c5" />
 
 Clicking the "Change password" button will open the password change form below.
 
 **"New password"** - This is for entering a new password that has at least 6 characters.
 
-**"Repeat new password"** - This is for repeating the new password.
+**"Repeat new password"** - This is for entering a new password and repeating it.
 
 **"Cancel"** - This is a button to cancel the new password and collapse the password change form.
 
