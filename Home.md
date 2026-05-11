@@ -2,7 +2,7 @@
 
 Welcome to the PantryChef documentation wiki.
 
-This wiki contains information about the projects main PantryChef website pages, secondary admin panel, and each pages functionality.
+This wiki contains information about the main PantryChef website pages, the secondary admin panel, and each page's functionality.
 
 Use the sections below to navigate to the page you need.
 
