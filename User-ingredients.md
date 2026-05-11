@@ -1,4 +1,4 @@
-This is the wiki page for the Recipe browser (/web/inventory.php). It is accessed via the top menu.
+This is the wiki page for the User ingredients (/web/inventory.php). It is accessed via the top menu.
 
 <img width="397" height="51" alt="image" src="https://github.com/user-attachments/assets/66283e00-e780-42e9-9c02-40644ab24429" />
 
