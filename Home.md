@@ -15,24 +15,24 @@ Main landing page of PantryChef.
 
 Contains recipe suggestions, ingredient searching, filters, and general navigation.
 
-## Recipe browser
+## [Recipe browser](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Recipe-browser)
 Used for browsing all recipes in the database without selecting ingredients.
 
 Includes recipe search and card/list view modes.
 
-## Detailed recipe
+## [Detailed recipe](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Detailed-recipe)
 Shows full recipe information such as ingredients, nutrition values, cooking steps, flavors, and regions.
 
-## User ingredients
+## [User ingredients](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/User-ingredients)
 Used for managing the user's stored ingredients and inventory.
 
-## Saved recipes
+## [Saved recipes](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Saved-recipes)
 Shows recipes saved by the user.
 
-## Profile
+## [Profile](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Profile)
 User profile management page.
 
-## Login page
+## [Login page](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Login-page)
 Used for logging into the website.
 
 ---
