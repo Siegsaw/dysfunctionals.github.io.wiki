@@ -39,21 +39,21 @@ Used for logging into the website.
 
 # Admin Pages
 
-## Admin
+## [Admin](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Admin)
 Main PantryAdmin dashboard.
 
 Provides access to all admin management pages.
 
-## Admin add recipe
+## [Admin add recipe](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Admin-add-recipe)
 Used for creating and inserting new recipes into the database.
 
-## Modify Recipes
+## [Modify Recipes](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Modify-Recipes)
 Used for editing and updating existing recipes.
 
-## Admin ingredients
+## [Admin ingredients](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Admin-ingredients)
 Used for viewing, adding, editing, searching, sorting, and removing ingredients.
 
-## Admin nutrition
+## [Admin nutrition](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Admin-nutrition)
 Used for assigning nutrition values to ingredients.
 
 ---
