@@ -1,4 +1,4 @@
-# Admin Dashboard (/admin/dashboard.php)
+This is the wiki page for the Admin Dashboard (/admin/dashboard.php)
 
 The admin dashboard is the main control panel for PantryAdmin.
 
