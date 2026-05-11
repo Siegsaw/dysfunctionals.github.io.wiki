@@ -4,13 +4,16 @@ The add recipe page is used for creating and inserting new recipes into the data
 
 It is accessed from the admin dashboard or the sidebar.
 
-<img width="1705" height="1145" alt="image" src="https://github.com/user-attachments/assets/8887bc1f-5c67-48e8-b21f-48d7eeb443a2" />
+<img width="300" height="558" alt="image" src="https://github.com/user-attachments/assets/950e7a31-fd39-46a1-bcb4-2da4699b58ec" />
 
 # Function
 
 * The page is used for creating structured recipe entries.
 * Recipe information, ingredients, flavors, regions, and cooking steps can be added.
 * The recipe can be previewed before saving it into the database.
+
+<img width="1092" height="1116" alt="image" src="https://github.com/user-attachments/assets/c397ad3c-02cc-4499-b4d1-c42ced0a0907" />
+
 
 # Main buttons and inputs
 
