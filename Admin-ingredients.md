@@ -1,6 +1,6 @@
 This is the wiki page for the Admin ingredients (/admin/ingredients.php).
 
-It is accessible via the menu on the left.
+It is accessed from the admin dashboard or the sidebar.
 
 <img width="295" height="576" alt="image" src="https://github.com/user-attachments/assets/605107fe-b6fd-4e50-bee5-423c25f2d97d" />
 
