@@ -1,67 +1,24 @@
 # Admin Dashboard (/admin/dashboard.php)
 
-The admin dashboard is the main page of the PantryAdmin panel.
+The admin dashboard is the main control panel for PantryAdmin.
 
 It is accessed after logging in as an admin user.
 
-<img width="1700" height="599" alt="Admin dashboard" src="YOUR_IMAGE_LINK_HERE" />
+<img width="1696" height="562" alt="image" src="https://github.com/user-attachments/assets/791c1a96-fbfb-4c25-acb5-58c265b1becb" />
 
 # Function
 
-* The admin dashboard is meant for managing the website data and structure.
-* It provides quick access to the main admin pages.
-* Admin users can use it to manage recipes, ingredients, users, and nutrition mapping.
+* The dashboard is used to access all admin management pages.
+* You can also go to the main website or log out from the admin panel.
 
-# Sidebar navigation
+# Main buttons and inputs
 
-The left sidebar contains the main admin navigation links.
+**"User Manager"** - Used for managing admin accounts and permissions.
 
-**"Dashboard"** - Opens the main admin dashboard.
+**"Add Recipe"** - Used for creating new recipes and inserting them into the database.
 
-**"Main Website"** - Opens the normal PantryChef website.
+**"Modify Recipes"** - Used for editing existing recipes and updating their data.
 
-**"User Manager"** - Opens the user management page.
+**"Ingredients"** - Used for viewing, adding, modifying and removing ingredients.
 
-**"Add Recipe"** - Opens the page for creating a new recipe.
-
-**"Modify Recipes"** - Opens the page for editing existing recipes.
-
-**"Ingredients"** - Opens the ingredients management page.
-
-**"Nutrition Mapping"** - Opens the page for assigning nutrition values to ingredients.
-
-**"Log out"** - Logs the admin user out of the admin panel.
-
-# Dashboard cards
-
-The dashboard contains shortcut cards for the main admin features.
-
-## Add Recipe
-
-Opens the recipe creation page.
-
-This page is used to create new recipes and insert them into the database.
-
-## Modify Recipes
-
-Opens the recipe editing page.
-
-This page is used to edit existing recipes and update their stored data.
-
-## Users
-
-Opens the user management page.
-
-This page is used to manage admin accounts and permissions.
-
-## Ingredients
-
-Opens the ingredients management page.
-
-This page is used to view, add, modify, search, sort, and remove ingredients.
-
-## Nutrition
-
-Opens the nutrition mapping page.
-
-This page is used to assign nutrition values to ingredients.
+**"Nutrition Mapping"** - Used for assigning nutrition values to ingredients.
