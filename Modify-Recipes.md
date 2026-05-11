@@ -4,10 +4,14 @@ The modify recipes page is used for editing and updating existing recipes in the
 
 It is accessed from the admin dashboard or the sidebar.
 
-<img width="1111" height="550" alt="image" src="https://github.com/user-attachments/assets/d5275182-a3a6-44c6-aa5c-63b8049a5aff" />
+<img width="306" height="577" alt="image" src="https://github.com/user-attachments/assets/2c37a4f4-c9ca-4282-a49e-0f59f80f9b9e" />
 
-This is what you see before you select a recipe. After selection you will see more information. Here is the scrambled eggs recipe as an example:
-<img width="1427" height="1987" alt="image" src="https://github.com/user-attachments/assets/c1d4c1a4-7b30-451a-9a5f-1abec2093da7" />
+This is what you see before you select a recipe. After selection you will see more information.
+
+<img width="1075" height="520" alt="image" src="https://github.com/user-attachments/assets/9bbcb3a8-49ba-4808-84c2-8abd1def4343" />
+
+ Here is the scrambled eggs recipe as an example:
+<img width="1081" height="1931" alt="image" src="https://github.com/user-attachments/assets/22b4ea40-a1ec-4db7-8108-aca39c3b4df2" />
 
 # Function
 
@@ -23,8 +27,10 @@ This is what you see before you select a recipe. After selection you will see mo
 **"Choose recipe"** - List used for selecting a recipe to modify.
 
 **"Recipe title"** - Input for editing the recipe name.
+<img width="1017" height="96" alt="image" src="https://github.com/user-attachments/assets/7e5522b2-18a8-4ab7-819a-dd685fdf4f0b" />
 
 **"Description"** - Input for editing the recipe description.
+<img width="1015" height="137" alt="image" src="https://github.com/user-attachments/assets/6c32257c-c413-4418-b83a-278bdb01376c" />
 
 **"Flavors"** - Multi-select list used for editing recipe flavors.
 
