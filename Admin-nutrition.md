@@ -1,6 +1,6 @@
 This is the wiki page for the Admin nutrition mapping (/admin/add_nutrition.php).
 
-It is accessible via the menu on the left.
+It is accessed from the admin dashboard or the sidebar.
 
 <img width="300" height="559" alt="image" src="https://github.com/user-attachments/assets/7062e31a-850a-491b-b516-26d6b8ccfaa2" />
 
