@@ -1,1 +1,1 @@
-Project created by KTU students.
+Project created by the KTU student group "The Dysfunctionals".
