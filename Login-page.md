@@ -1,4 +1,4 @@
-This is the wiki page for the Recipe browser (/web/login.php). It is accessed via the top menu.
+This is the wiki page for the Login page(/web/login.php). It is accessed via the top menu.
 
 <img width="264" height="53" alt="image" src="https://github.com/user-attachments/assets/1cdc8970-d238-4b90-88c8-1dde5fd8d635" />
 
