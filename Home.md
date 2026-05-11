@@ -10,7 +10,7 @@ Use the sections below to navigate to the page you need.
 
 # Main Website Pages
 
-## Home-Index
+## [Home-Index](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Home%E2%80%90Index)
 Main landing page of PantryChef.
 
 Contains recipe suggestions, ingredient searching, filters, and general navigation.
