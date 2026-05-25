@@ -2,9 +2,91 @@
 
 Welcome to the PantryChef documentation wiki.
 
-This wiki contains information about the main PantryChef website pages, the secondary admin panel, and each page's functionality.
+This wiki contains technical and user documentation for the PantryChef project, including descriptions of the main website, admin panel, system functionality, and testing results.
 
-Use the sections below to navigate to the page you need.
+---
+
+# Project Name
+
+**PantryChef**
+
+PantryChef is a recipe and pantry management web application designed to help users discover recipes based on available ingredients, manage pantry inventory, and view recipe nutritional information.
+
+The system also includes a dedicated admin panel for managing recipes, ingredients, and nutrition mappings.
+
+---
+
+# Team Members
+
+**Project Lead** - Sieg  
+  https://github.com/Siegsaw
+
+https://github.com/Viktorija002
+
+https://github.com/CaptainUnderpants-67
+
+---
+
+# Technical Task
+
+The objective of PantryChef is to create a full-stack web application that allows:
+
+### User-side functionality
+- Recipe browsing
+- Recipe searching
+- Ingredient-based recipe filtering
+- Personal ingredient inventory management
+- Saved recipes
+- Recipe nutrition viewing
+- User profile management
+
+### Admin-side functionality
+- Adding recipes
+- Modifying recipes
+- Ingredient management
+- Nutrition mapping
+- Recipe metadata management
+
+The project is implemented using:
+
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MariaDB
+- Nginx
+- PHP-FPM
+
+---
+
+# Testing and Results
+
+Testing documentation and results are available here:
+
+## [Testing and Results](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Testing-and-Results)
+
+This page contains:
+
+- Functionality testing
+- Validation testing
+- Database testing
+- User interface testing
+- Bug fixes and resolved issues
+- Test result summaries
+
+---
+
+# User Documentation
+
+Detailed user documentation is available in the wiki pages below.
+
+Each page contains:
+
+- Page description
+- Functional explanation
+- Main buttons and inputs
+- Interface screenshots
+- Usage examples
 
 ---
 
@@ -55,13 +137,3 @@ Used for viewing, adding, editing, searching, sorting, and removing ingredients.
 
 ## [Admin nutrition](https://github.com/Siegsaw/dysfunctionals.github.io/wiki/Admin-nutrition)
 Used for assigning nutrition values to ingredients.
-
----
-
-# Additional Information
-
-Each wiki page contains:
-* A description of the page
-* Its purpose and functionality
-* Main buttons and inputs
-* Example screenshots
