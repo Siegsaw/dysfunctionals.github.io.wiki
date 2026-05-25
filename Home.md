@@ -68,10 +68,7 @@ Testing documentation and results are available here:
 This page contains:
 
 - Functionality testing
-- Validation testing
-- Database testing
 - User interface testing
-- Bug fixes and resolved issues
 - Test result summaries
 
 ---
