@@ -780,11 +780,11 @@ table.MsoTableGrid
 
 1.   Ingrediento pridėjimas prie prisijungusio naudotojo ingredientų
 --
-Žingsniai | Aprašymas | Tikėtinas   rezultatas
-1 | Turimo   produkto, agurko, pavadinimo įvedimas. | Ingredientas   bus išsaugotas vartotojo inventoriuje ir bus rodomi receptai su esamu ingredientu.
-2 | Kiekio   įvedimas gramais. | Prie   ingrediento bus rodomas įvestas jo kiekis.
-3 | Galiojimo   datos įvedimas. | Prie   ingrediento bus rodomas įvesta jo data.
-4 | “+”   paspaudimas, agurko pridėjimas. | Agurkas atsiranda naudotojo turimuose ingredientuose.
+Žingsniai | Aprašymas | Tikėtinas   rezultatas | Gautas rezultatas
+1 | Turimo   produkto, agurko, pavadinimo įvedimas. | Ingrediento   pavadinimas iššokančiame sąraše bus pasiūlytas pradedant rašyti pirmąsias   raides, jį naudotojas pasirinks. | Vedant   ingrediento pavadinimą iššokančiame sąraše tarp pasirinkimų yra agurko   pavadinimas, jį naudotojas pasirinko.
+2 | Kiekio   įvedimas gramais. | Leis   naudotojui prie kieko įvesti ingrediento kiekį gramais. | Naudotojas   įvedė ingrediento kiekį gramais.
+3 | Galiojimo   datos įvedimas. | Prie   ingrediento bus galima įvesti jo galiojimo datą. | Prie   ingrediento naudotojas įvedė ingrediento galiojimo datą.
+4 | “+”   paspaudimas, agurko pridėjimas. | Agurkas atsiras naudotojo turimuose ingredientuose. | Agurkas atsirado naudotojo turimuose ingredientuose.
 
 
 
